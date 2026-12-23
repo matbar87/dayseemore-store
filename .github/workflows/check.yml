@@ -22,7 +22,6 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: matbar87/dayseemore-os
-          ref: claude/laughing-einstein-i9syx0   # until 0.10.0 is on main: only then remove this line
           path: os
           persist-credentials: false
       - uses: actions/setup-node@v4
